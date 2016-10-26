@@ -45,8 +45,8 @@ Cookie: JSESSIONID=F013E67BC630886E5E5530A806D53218;
 \<base64cred\> has this format:  
 username:password  
 Sample:  
-_plain test cred:_ > admin:admin  
-_base64cred:_ > YWRtaW46YWRtaW4=  
+_plain test cred:_ `admin:admin`  
+_base64cred:_ `YWRtaW46YWRtaW4=`  
   
 Links:  
 Online Encoder:  
