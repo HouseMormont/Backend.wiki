@@ -21,8 +21,10 @@ string or json
 404 user unauthenticated    
 
 #####Sample call:  
-URL: http://localhost:8080/demo   
-HEADERS: Authorization: Basic YWRtaW46YWRtaW4=  
+1. URL:  
+http://localhost:8080/demo    
+2. HEADERS:  
+Authorization: Basic YWRtaW46YWRtaW4=   
 
 #####Sample result:  
 1. Body: Welcome admin    
