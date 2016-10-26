@@ -42,11 +42,11 @@ After authentication the header should have:
 Cookie: JSESSIONID=F013E67BC630886E5E5530A806D53218;  
 
 
-\<base64cred\> have this format:  
+\<base64cred\> has this format:  
 username:password  
 Sample:  
-plain test cred: admin:admin  
-base64cred: YWRtaW46YWRtaW4=  
+_plain test cred:_ > admin:admin  
+_base64cred:_ > YWRtaW46YWRtaW4=  
   
 Links:  
 Online Encoder:  
