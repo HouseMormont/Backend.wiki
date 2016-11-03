@@ -3,28 +3,47 @@ Welcome to the Backend wiki!
 //we need a template and see what we need to document
 # API documentation
 ### Login:
-0. URI: /demo  
-//should use POST
-1. Method: GET  
-2. Headers:  
-Authorization: Basic \<base64cred\>   
+0. URI: /login  
+1. Method: POST  
+2. Headers:   
+Username: \<username\>   
+Password: \<password\>  
 3. Body:  
-<empty>  
+\<empty\>  
 4. Response Header:  
 Set-Cookie: JSESSIONID=\<token\>;  
 5. Response Body:  
-//Should return only json   
-string or json  
+JSON   
+//should have a standard format->discuss   
 6. Status code:   
 200 OK    
-401 unauthorized    
-404 user unauthenticated    
+401 unauthorized     
 
-#####Sample call:  
+
+
+### Check Login:
+0. URI: /check_login  
+1. Method: GET  
+2. Headers:   
+Cookie: JSESSIONID=\<token\>
+3. Body:  
+\<empty\>  
+4. Response Header:  
+Set-Cookie: JSESSIONID=\<token\>;  
+5. Response Body:  
+String   
+6. Status code:   
+200 OK    
+404 Not found -> not authenticated(should be changed)        
+
+
+#####Samples:  
+##### I. Login:
 1. URL:  
-http://localhost:8080/demo    
+https://localhost:8443/login    
 2. HEADERS:  
-Authorization: Basic YWRtaW46YWRtaW4=   
+Username: admin
+Password: admin   
 
 #####Sample result:  
 1. Body: Welcome admin    
@@ -39,16 +58,10 @@ Set-Cookie: **JSESSIONID=F013E67BC630886E5E5530A806D53218**;path=/;HttpOnly
 Content-Length: 13  
 Content-Type: text/plain; charset=UTF-8  
 Expires: 0  
-  
-After authentication the header should have:  
+
+Use this header to authenticate from now on:  
 Cookie: JSESSIONID=F013E67BC630886E5E5530A806D53218;  
-
-
-\<base64cred\> has this format:  
-username:password  
-Sample:  
-_plain test cred:_ `admin:admin`  
-_base64cred:_ `YWRtaW46YWRtaW4=`  
+ 
   
 Links:  
 Online Encoder:  
