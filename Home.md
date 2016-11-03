@@ -6,8 +6,9 @@ Welcome to the Backend wiki!
 0. URI: /login  
 1. Method: POST  
 2. Headers:   
-Username: \<username\>   
-Password: \<password\>  
+Username: \<username\>    
+Password: \<password\>   
+//should be discussed, currently we use them as plain text, should hash/encrypt them    
 3. Body:  
 \<empty\>  
 4. Response Header:  
